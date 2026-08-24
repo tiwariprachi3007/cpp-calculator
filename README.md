@@ -11,4 +11,3 @@ From the project directory:
 
 cmake -S . -B build
 cmake --build build
-Run the generated calculator-gui executable from the build directory.
